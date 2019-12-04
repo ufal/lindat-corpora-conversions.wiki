@@ -1,7 +1,7 @@
 The conversion to PDT to Kontext via TEITOK works in a number of steps:
 
 - There is a TEITOK project for PDT that has all the appropriate settings 
-- The PDT files are kept separate in the xmlfiles folder in that project
+- The TEI/XML files for PDT are kept as separate files in the xmlfiles folder in that project
 - Those files are generated from the original PML files (which were copied to the Originals folder in that project) by a script Scripts/pdt2teitok.pl - which converts one file at a time; the whole corpus is converted by a "find":
 
 <code>
